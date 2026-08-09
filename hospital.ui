@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>HospitalApp</class>
+ <widget class="QMainWindow" name="HospitalApp">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hospital Management System</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="text">
+       <string>Hospital Management System</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QGroupBox" name="doctorsGroup">
+      <property name="title">
+       <string>Doctors</string>
+      </property>
+
+      <layout class="QVBoxLayout" name="doctorsLayout">
+
+       <item>
+        <layout class="QHBoxLayout" name="doctorInputLayout">
+
+         <item>
+          <widget class="QLineEdit" name="doctorNameInput">
+           <property name="placeholderText">
+            <string>Doctor name</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QLineEdit" name="doctorSpecialtyInput">
+           <property name="placeholderText">
+            <string>Specialty</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QPushButton" name="addDoctorButton">
+           <property name="text">
+            <string>Add Doctor</string>
+           </property>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <item>
+        <layout class="QHBoxLayout" name="doctorSearchLayout">
+
+         <item>
+          <widget class="QLineEdit" name="doctorSearchInput">
+           <property name="placeholderText">
+            <string>Search doctors by name or specialty</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QPushButton" name="searchDoctorButton">
+           <property name="text">
+            <string>Search</string>
+           </property>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <item>
+        <widget class="QTableWidget" name="doctorsTable">
+         <property name="columnCount">
+          <number>2</number>
+         </property>
+         <property name="rowCount">
+          <number>0</number>
+         </property>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Specialty</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QGroupBox" name="patientsGroup">
+      <property name="title">
+       <string>Patients</string>
+      </property>
+
+      <layout class="QVBoxLayout" name="patientsLayout">
+
+       <item>
+        <layout class="QHBoxLayout" name="patientInputLayout">
+
+         <item>
+          <widget class="QLineEdit" name="patientNameInput">
+           <property name="placeholderText">
+            <string>Patient name</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QLineEdit" name="patientAgeInput">
+           <property name="placeholderText">
+            <string>Age</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QLineEdit" name="patientDiseaseInput">
+           <property name="placeholderText">
+            <string>Disease</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QPushButton" name="addPatientButton">
+           <property name="text">
+            <string>Add Patient</string>
+           </property>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <item>
+        <layout class="QHBoxLayout" name="patientSearchLayout">
+
+         <item>
+          <widget class="QLineEdit" name="patientSearchInput">
+           <property name="placeholderText">
+            <string>Search patients by name or disease</string>
+           </property>
+          </widget>
+         </item>
+
+         <item>
+          <widget class="QPushButton" name="searchPatientButton">
+           <property name="text">
+            <string>Search</string>
+           </property>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <item>
+        <widget class="QTableWidget" name="patientsTable">
+         <property name="columnCount">
+          <number>3</number>
+         </property>
+         <property name="rowCount">
+          <number>0</number>
+         </property>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Age</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Disease</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>900</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
